@@ -23,4 +23,11 @@
 4. `npm run dev` inside `server/` to start the API (default port 4000). The server bootstraps the schema automatically the first time it connects.
 
 With both servers running, the React app will be available on Vite’s port and can query the API under `http://localhost:4000/api`.
+
+## Loading seed data
+
+- Duplicate `server/seed-data.example.json` as `server/seed-data.json` (or point the seeding script at your own JSON file) and replace the example content with your real data. The top-level keys correspond to tables (`staff`, `inventoryItems`, `menuItems`, `orders`, etc.). `menuItems` can reference inventory by supplying either `inventoryItemIds` or `inventoryItemNames`.
+- From the `server/` directory run `npm run seed`. By default it looks for `server/seed-data.json`. Pass `--file path/to/file.json` to use a different file.
+- Add `--reset` if you want to wipe all existing records before inserting (the script truncates the tables in a single transaction).
+- The script validates the JSON structure with Zod, wraps inserts in a transaction, and reuses the same Postgres connection string that the API server uses. Make sure your database is reachable before running it.
   
