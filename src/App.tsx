@@ -82,17 +82,17 @@ export default function App() {
         if (staffResponse.length === 0) {
           try {
             const demoStaff = await api.createStaff({
-              name: 'Demo Manager',
-              email: 'demo.manager@example.com',
+              name: 'Sarah Johnson',
+              email: 'sarah.j@restaurant.com',
               role: 'manager',
-              pin: '0000',
-              phone: '555-0000',
-              hireDate: new Date().toISOString(),
-              hourlyRate: 0,
+              pin: '1234',
+              phone: '555-0101',
+              hireDate: '2023-01-15',
+              hourlyRate: 25,
               isActive: true,
             });
             staffResponse = [demoStaff];
-            toast.info('Created demo staff account. PIN: 0000');
+            toast.info('Created demo staff account. PIN: 1234');
           } catch (createError) {
             const message =
               createError instanceof Error

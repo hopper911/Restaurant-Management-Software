@@ -1,7 +1,22 @@
 
-  # Restaurant Management Software
+# Restaurant Management Software
 
-  This is a code bundle for Restaurant Management Software. The original project is available at https://www.figma.com/design/e7OxRKLAyX8Z44PcnA1bvh/Restaurant-Management-Software.
+This is a code bundle for Restaurant Management Software.
+
+- Figma Make: https://www.figma.com/make/e7OxRKLAyX8Z44PcnA1bvh/Restaurant-Management-Software
+- Published prototype: https://bliss-tuba-22915849.figma.site
+- Design file: https://www.figma.com/design/e7OxRKLAyX8Z44PcnA1bvh/Restaurant-Management-Software
+
+Seed data matches the Figma Make demo staff and sample orders:
+
+| Name | Role | PIN |
+|------|------|-----|
+| Sarah Johnson | manager | 1234 |
+| Mike Chen | counter | 2345 |
+| Emma Davis | counter | 3456 |
+| Carlos Rodriguez | kitchen | 4567 |
+| Jessica Martinez | kitchen | 5678 |
+| Admin User | admin | 0000 |
 
 ## Prerequisites
 
