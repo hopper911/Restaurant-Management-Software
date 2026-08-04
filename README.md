@@ -19,7 +19,11 @@ Self-initiated portfolio concept by **Kiril Mironyuk** — a fictional B2B SaaS 
 
 Design source of truth: [MiroTech Ops Intelligence (Figma)](https://www.figma.com/design/83s82hQQsvrs4LSVfamIGN)
 
-Includes brand system, product screens, component library direction, and marketing/sales frames.
+Includes:
+- **01 Brand System** — color variables, guidelines, logo direction, type ramp
+- **02 Product UX** — eight hi-fi screens, mobile anomaly notification, empty/loading/success/error states
+
+Clickable prototype for portfolio review: the coded `/app` demo (same screens + sample data). Additional component-library and sales-collateral artboards can be extended in Figma when MCP quota allows; coded previews already live at `/collateral`.
 
 ## Stack
 
