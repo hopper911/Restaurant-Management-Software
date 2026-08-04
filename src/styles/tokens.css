@@ -1,0 +1,186 @@
+:root {
+  /* Brand — MiroTech Ops Intelligence (final identity) */
+  --mt-ink: #0a1628;
+  --mt-ink-soft: #12233a;
+  --mt-slate: #1e3348;
+  --mt-muted: #64748b;
+  --mt-fog: #cbd5e1;
+  --mt-cloud: #e8eef5;
+  --mt-paper: #f5f7fa;
+  --mt-white: #ffffff;
+
+  --mt-blue: #2563eb;
+  --mt-blue-deep: #1e40af;
+  --mt-cyan: #22d3ee;
+  --mt-green: #7ddc65;
+  --mt-teal: #2563eb; /* alias: primary action = blue */
+  --mt-signal: #22d3ee;
+  --mt-signal-soft: #a5f3fc;
+  --mt-amber: #f59e0b;
+  --mt-amber-soft: #fde68a;
+  --mt-risk: #e11d48;
+  --mt-ok: #7ddc65;
+
+  /* Data viz palette */
+  --viz-1: #2563eb;
+  --viz-2: #22d3ee;
+  --viz-3: #7ddc65;
+  --viz-4: #38bdf8;
+  --viz-5: #818cf8;
+  --viz-6: #fb7185;
+
+  /* Typography — Manrope (modern, clear, professional) */
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 40px rgba(10, 22, 40, 0.08);
+  --shadow-lift: 0 20px 50px rgba(10, 22, 40, 0.16);
+
+  color-scheme: light;
+  font-family: var(--font-body);
+  color: var(--mt-ink);
+  background: var(--mt-paper);
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 560px at 90% -8%, rgba(34, 211, 238, 0.16), transparent 55%),
+    radial-gradient(900px 500px at -8% 18%, rgba(37, 99, 235, 0.14), transparent 50%),
+    radial-gradient(700px 400px at 70% 100%, rgba(125, 220, 101, 0.08), transparent 45%),
+    linear-gradient(180deg, #eef2f7 0%, var(--mt-paper) 42%, #edf1f6 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+}
+
+.sample-banner {
+  background: var(--mt-ink);
+  color: var(--mt-cyan);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 0.4rem 1rem;
+  font-family: var(--font-mono);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes chart-draw {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scaleY(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-fade-up-delay {
+  animation: fade-up 0.7s ease-out 0.15s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fade-up 0.7s ease-out 0.3s both;
+}
+
+.animate-chart {
+  animation: chart-draw 0.9s ease-out 0.25s both;
+  transform-origin: bottom;
+}
