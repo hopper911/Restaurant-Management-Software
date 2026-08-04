@@ -38,7 +38,7 @@ export function ForecastPage() {
               <Tooltip formatter={(v: number) => currency(v)} />
               <Legend />
               <Line type="monotone" dataKey="current" stroke="#e11d48" strokeWidth={2} dot={false} />
-              <Line type="monotone" dataKey="optimized" stroke="#0d9488" strokeWidth={2} dot={false} />
+              <Line type="monotone" dataKey="optimized" stroke="#2563EB" strokeWidth={2} dot={false} />
             </LineChart>
           </ResponsiveContainer>
         </div>

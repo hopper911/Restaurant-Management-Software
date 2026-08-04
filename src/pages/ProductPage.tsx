@@ -14,7 +14,7 @@ const screens = [
 export function ProductPage() {
   return (
     <main className="mx-auto max-w-6xl px-5 py-14">
-      <p className="text-xs uppercase tracking-[0.18em] text-teal">Product</p>
+      <p className="text-xs uppercase tracking-[0.18em] text-blue">Product</p>
       <h1 className="mt-3 max-w-3xl text-4xl font-bold text-ink sm:text-5xl">
         Ops Intelligence turns fragmented tech spend into an actionable workspace.
       </h1>
@@ -26,7 +26,7 @@ export function ProductPage() {
       <div className="mt-10 flex flex-wrap gap-3">
         <Link
           to="/app"
-          className="rounded-[10px] bg-teal px-5 py-3 text-sm font-semibold text-white hover:bg-[#0f766e]"
+          className="rounded-[10px] bg-blue px-5 py-3 text-sm font-semibold text-white hover:bg-blue-deep"
         >
           Launch interactive demo
         </Link>
@@ -44,7 +44,7 @@ export function ProductPage() {
             key={screen.name}
             className="flex gap-4 rounded-[16px] border border-fog/80 bg-white/70 p-5"
           >
-            <span className="tabular text-sm text-teal">{String(i + 1).padStart(2, '0')}</span>
+            <span className="tabular text-sm text-blue">{String(i + 1).padStart(2, '0')}</span>
             <div>
               <h2 className="text-lg font-bold text-ink">{screen.name}</h2>
               <p className="mt-1 text-sm text-muted">{screen.purpose}</p>

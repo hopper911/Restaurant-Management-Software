@@ -31,8 +31,8 @@ export function AssistantPage() {
           <p className="text-xs uppercase tracking-[0.12em] text-muted">You</p>
           <p className="mt-2 font-medium text-ink">{item.q}</p>
         </div>
-        <div className="mt-4 rounded-[14px] border border-teal/30 bg-signal-soft/20 p-4">
-          <p className="text-xs uppercase tracking-[0.12em] text-teal">MiroTech assistant</p>
+        <div className="mt-4 rounded-[14px] border border-blue/30 bg-signal-soft/20 p-4">
+          <p className="text-xs uppercase tracking-[0.12em] text-blue">MiroTech assistant</p>
           <p className="mt-2 text-sm leading-relaxed text-ink">{item.a}</p>
           <div className="mt-4 flex flex-wrap gap-2">
             {item.sources.map((s) => (

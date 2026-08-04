@@ -1,33 +1,37 @@
 :root {
-  /* Brand — MiroTech Ops Intelligence */
-  --mt-ink: #0f1c24;
-  --mt-ink-soft: #1a2d3a;
-  --mt-slate: #2a3f4d;
-  --mt-muted: #5c7383;
-  --mt-fog: #c5d4de;
-  --mt-cloud: #e8eef2;
-  --mt-paper: #f4f7f9;
+  /* Brand — MiroTech Ops Intelligence (final identity) */
+  --mt-ink: #0a1628;
+  --mt-ink-soft: #12233a;
+  --mt-slate: #1e3348;
+  --mt-muted: #64748b;
+  --mt-fog: #cbd5e1;
+  --mt-cloud: #e8eef5;
+  --mt-paper: #f5f7fa;
   --mt-white: #ffffff;
 
-  --mt-teal: #0d9488;
-  --mt-signal: #2dd4bf;
-  --mt-signal-soft: #99f6e4;
+  --mt-blue: #2563eb;
+  --mt-blue-deep: #1e40af;
+  --mt-cyan: #22d3ee;
+  --mt-green: #7ddc65;
+  --mt-teal: #2563eb; /* alias: primary action = blue */
+  --mt-signal: #22d3ee;
+  --mt-signal-soft: #a5f3fc;
   --mt-amber: #f59e0b;
   --mt-amber-soft: #fde68a;
   --mt-risk: #e11d48;
-  --mt-ok: #10b981;
+  --mt-ok: #7ddc65;
 
   /* Data viz palette */
-  --viz-1: #0d9488;
-  --viz-2: #2dd4bf;
-  --viz-3: #38bdf8;
-  --viz-4: #f59e0b;
-  --viz-5: #a78bfa;
+  --viz-1: #2563eb;
+  --viz-2: #22d3ee;
+  --viz-3: #7ddc65;
+  --viz-4: #38bdf8;
+  --viz-5: #818cf8;
   --viz-6: #fb7185;
 
-  /* Typography */
-  --font-display: "Syne", system-ui, sans-serif;
-  --font-body: "DM Sans", system-ui, sans-serif;
+  /* Typography — Manrope (modern, clear, professional) */
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
   /* Spacing scale */
@@ -48,8 +52,8 @@
   --radius-xl: 24px;
 
   /* Shadows */
-  --shadow-soft: 0 12px 40px rgba(15, 28, 36, 0.08);
-  --shadow-lift: 0 20px 50px rgba(15, 28, 36, 0.14);
+  --shadow-soft: 0 12px 40px rgba(10, 22, 40, 0.08);
+  --shadow-lift: 0 20px 50px rgba(10, 22, 40, 0.16);
 
   color-scheme: light;
   font-family: var(--font-body);
@@ -76,9 +80,10 @@ body {
   min-width: 320px;
   min-height: 100vh;
   background:
-    radial-gradient(1200px 600px at 85% -10%, rgba(45, 212, 191, 0.18), transparent 55%),
-    radial-gradient(900px 500px at -5% 20%, rgba(56, 189, 248, 0.12), transparent 50%),
-    linear-gradient(180deg, #eef3f6 0%, var(--mt-paper) 40%, #edf2f5 100%);
+    radial-gradient(1100px 560px at 90% -8%, rgba(34, 211, 238, 0.16), transparent 55%),
+    radial-gradient(900px 500px at -8% 18%, rgba(37, 99, 235, 0.14), transparent 50%),
+    radial-gradient(700px 400px at 70% 100%, rgba(125, 220, 101, 0.08), transparent 45%),
+    linear-gradient(180deg, #eef2f7 0%, var(--mt-paper) 42%, #edf1f6 100%);
 }
 
 #root {
@@ -107,7 +112,7 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  line-height: 1.1;
+  line-height: 1.12;
   letter-spacing: -0.02em;
   margin: 0;
 }
@@ -123,7 +128,7 @@ p {
 
 .sample-banner {
   background: var(--mt-ink);
-  color: var(--mt-signal-soft);
+  color: var(--mt-cyan);
   font-size: 0.75rem;
   letter-spacing: 0.04em;
   text-align: center;

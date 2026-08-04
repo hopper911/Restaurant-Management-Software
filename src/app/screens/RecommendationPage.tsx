@@ -13,13 +13,13 @@ export function RecommendationPage() {
         subtitle="Issue, evidence, savings estimate, risk, and approval."
       />
       <Panel>
-        <p className="text-xs uppercase tracking-[0.12em] text-teal">{rec.status} · {rec.owner}</p>
+        <p className="text-xs uppercase tracking-[0.12em] text-blue">{rec.status} · {rec.owner}</p>
         <h2 className="mt-2 text-2xl font-bold text-ink">{rec.title}</h2>
         <p className="mt-3 text-muted">{rec.issue}</p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <div className="rounded-[12px] bg-paper p-4">
             <p className="text-xs text-muted">Estimated savings</p>
-            <p className="tabular mt-1 text-3xl font-bold text-teal">{currency(rec.savings)}/mo</p>
+            <p className="tabular mt-1 text-3xl font-bold text-blue">{currency(rec.savings)}/mo</p>
           </div>
           <div className="rounded-[12px] bg-paper p-4">
             <p className="text-xs text-muted">Risk</p>
@@ -33,7 +33,7 @@ export function RecommendationPage() {
         <div className="mt-8 flex flex-wrap gap-3">
           <button
             type="button"
-            className="rounded-[10px] bg-teal px-4 py-2 text-sm font-semibold text-white"
+            className="rounded-[10px] bg-blue px-4 py-2 text-sm font-semibold text-white"
           >
             Approve recommendation
           </button>

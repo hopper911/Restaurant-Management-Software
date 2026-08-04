@@ -19,7 +19,7 @@ const sections = [
   },
   {
     title: '5. Design system + final solution',
-    body: 'Brand system: slate ink, signal teal, amber risk, Syne display + DM Sans body + IBM Plex Mono for data. Product system includes eight primary screens, empty/loading/success/error states, mobile anomaly notification, and a Figma component library with variants. Tokens are mirrored in code.',
+    body: 'Brand system: deep navy #0A1628, primary blue #2563EB, cyan #22D3EE, green #7DDC65, Manrope typography, and the network-M logo mark. Product system includes eight primary screens, empty/loading/success/error states, mobile anomaly notification, and Figma brand artboards. Tokens are mirrored in code.',
   },
   {
     title: '6. Marketing applications + outcomes',
@@ -34,7 +34,7 @@ const sections = [
 export function CaseStudyPage() {
   return (
     <main className="mx-auto max-w-3xl px-5 py-14">
-      <p className="text-xs uppercase tracking-[0.18em] text-teal">Case study</p>
+      <p className="text-xs uppercase tracking-[0.18em] text-blue">Case study</p>
       <h1 className="mt-3 text-4xl font-bold text-ink sm:text-5xl">MiroTech Ops Intelligence</h1>
       <p className="mt-3 text-sm font-medium text-slate">
         Brand Strategy · Product Design · B2B SaaS · Marketing
@@ -46,7 +46,7 @@ export function CaseStudyPage() {
       </p>
 
       <div className="mt-6 flex flex-wrap gap-3 text-sm">
-        <Link to="/app" className="rounded-[10px] bg-teal px-4 py-2 font-semibold text-white">
+        <Link to="/app" className="rounded-[10px] bg-blue px-4 py-2 font-semibold text-white">
           Product demo
         </Link>
         <a

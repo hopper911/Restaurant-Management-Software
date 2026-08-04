@@ -34,7 +34,7 @@ const tiers = [
 export function PricingPage() {
   return (
     <main className="mx-auto max-w-6xl px-5 py-14">
-      <p className="text-xs uppercase tracking-[0.18em] text-teal">Pricing</p>
+      <p className="text-xs uppercase tracking-[0.18em] text-blue">Pricing</p>
       <h1 className="mt-3 text-4xl font-bold text-ink sm:text-5xl">Simple seats. Clear outcomes.</h1>
       <p className="mt-4 max-w-2xl text-lg text-muted">
         Sample pricing for this portfolio concept. Figures illustrate packaging — not a live offer.
@@ -46,7 +46,7 @@ export function PricingPage() {
             key={tier.name}
             className={`rounded-[20px] border p-6 ${
               tier.featured
-                ? 'border-teal bg-ink text-cloud shadow-[var(--shadow-lift)]'
+                ? 'border-blue bg-ink text-cloud shadow-[var(--shadow-lift)]'
                 : 'border-fog bg-white/70'
             }`}
           >
@@ -61,7 +61,7 @@ export function PricingPage() {
             <ul className="mt-6 space-y-2 text-sm">
               {tier.features.map((f) => (
                 <li key={f} className="flex gap-2">
-                  <span className={tier.featured ? 'text-signal' : 'text-teal'}>✓</span>
+                  <span className={tier.featured ? 'text-signal' : 'text-blue'}>✓</span>
                   {f}
                 </li>
               ))}

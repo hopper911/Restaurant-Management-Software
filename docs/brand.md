@@ -1,40 +1,27 @@
 # MiroTech brand system
 
 ## Positioning
-Operational clarity for growing tech stacks — cool slate ink, signal teal, amber risk. Avoid purple glow aesthetics and FinOps brand mimicry.
+See what your operations are **really** telling you. Technical clarity for growing tech stacks — deep navy, primary blue, cyan signal, green accent.
 
 ## Logo
-- **Primary:** Wordmark “MiroTech” + mark (M waveform + amber signal dot) on slate rounded square.
-- **Secondary:** Mark alone for favicons, app chrome, and dense UI.
+- **Mark:** Abstract geometric **M** as a six-node network — left column of three nodes (navy→blue), diagonal to cyan base, rising right stroke ending in green.
+- **Wordmark:** MIROTECH (bold caps) + OPS INTELLIGENCE (tracked small caps).
+- **Layouts:** Horizontal lockup · Stacked · App icon (mark on `#0A1628` rounded square).
 
 ## Color
 | Token | Hex | Use |
 | --- | --- | --- |
-| Ink | `#0F1C24` | Primary text, app chrome |
-| Slate | `#2A3F4D` | Secondary surfaces |
-| Teal | `#0D9488` | Primary actions |
-| Signal | `#2DD4BF` | Highlights, charts |
-| Amber | `#F59E0B` | Warnings, forecast alt |
-| Risk | `#E11D48` | Anomalies, errors |
-| OK | `#10B981` | Healthy states |
-| Paper | `#F4F7F9` | Page background |
+| Deep navy | `#0A1628` | Ink, chrome, dark surfaces |
+| Primary blue | `#2563EB` | Primary actions, left logo stroke |
+| Cyan | `#22D3EE` | Highlights, charts, mid logo |
+| Green | `#7DDC65` | Accent, savings, logo tip, “really” |
+| Paper | `#F5F7FA` | Page background / light text on dark |
 
 ## Typography
-- **Display:** Syne (600–800) — brand moments, screen titles
-- **Body:** DM Sans — UI and marketing copy
-- **Data:** IBM Plex Mono — tabular metrics
+**Manrope** (400–800) — modern, clear, professional. IBM Plex Mono for tabular metrics.
 
-## Spacing
-4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96 px scale.
+## Icon system
+Thin-line icons: Performance · Optimization · Connectivity · Systems · Insights — blue/cyan/green accents.
 
-## Iconography & illustration
-Lucide-style line icons at 1.5–2px stroke. Illustration direction: abstract operational grids and soft mesh — not cartoon clouds.
-
-## Photography
-Real infrastructure / workplace atmosphere when needed; prefer restrained desaturation with teal accent color grade.
-
-## Data visualization palette
-`#0D9488`, `#2DD4BF`, `#38BDF8`, `#F59E0B`, `#A78BFA`, `#FB7185`
-
-## Templates
-Presentation title slides and social squares use ink backgrounds, signal accents, and Syne headlines. See `/collateral` and Figma file.
+## Data visualization
+`#2563EB`, `#22D3EE`, `#7DDC65`, `#38BDF8`, `#818CF8`, `#FB7185`

@@ -45,7 +45,7 @@ export function DashboardPage() {
                 <XAxis dataKey="month" tickLine={false} axisLine={false} />
                 <YAxis tickFormatter={(v) => `$${Math.round(v / 1000)}k`} width={48} tickLine={false} axisLine={false} />
                 <Tooltip formatter={(v: number) => currency(v)} />
-                <Area type="monotone" dataKey="spend" stroke="#0d9488" fill="#99f6e4" strokeWidth={2} />
+                <Area type="monotone" dataKey="spend" stroke="#2563EB" fill="#A5F3FC" strokeWidth={2} />
                 <Area type="monotone" dataKey="optimized" stroke="#f59e0b" fill="transparent" strokeDasharray="4 4" strokeWidth={2} />
               </AreaChart>
             </ResponsiveContainer>
@@ -57,7 +57,7 @@ export function DashboardPage() {
               <li key={rec.id}>
                 <Link
                   to={`/app/recommendations/${rec.id}`}
-                  className="block rounded-[12px] border border-fog p-3 transition hover:border-teal/50"
+                  className="block rounded-[12px] border border-fog p-3 transition hover:border-blue/50"
                 >
                   <p className="text-sm font-semibold text-ink">{rec.title}</p>
                   <p className="mt-1 text-xs text-muted">

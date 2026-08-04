@@ -9,7 +9,7 @@ import {
   YAxis,
 } from 'recharts'
 import data from '../data/sample-ops.json'
-import { BrandMark } from '../components/BrandMark'
+import { LogoLockup } from '../components/BrandMark'
 
 const currency = (n: number) =>
   new Intl.NumberFormat('en-US', {
@@ -26,22 +26,20 @@ export function HomePage() {
           className="pointer-events-none absolute inset-0 opacity-40"
           style={{
             backgroundImage:
-              'linear-gradient(rgba(15,28,36,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(15,28,36,0.04) 1px, transparent 1px)',
+              'linear-gradient(rgba(10,22,40,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(10,22,40,0.045) 1px, transparent 1px)',
             backgroundSize: '48px 48px',
           }}
         />
         <div className="relative mx-auto grid max-w-6xl gap-12 px-5 pb-20 pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:pt-20">
           <div>
-            <div className="animate-fade-up mb-6 flex items-center gap-3">
-              <BrandMark size={48} />
-              <div>
-                <p className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-                  MiroTech
-                </p>
-                <p className="text-xs uppercase tracking-[0.2em] text-teal">Ops Intelligence</p>
-              </div>
+            <div className="animate-fade-up mb-6">
+              <LogoLockup size={52} />
             </div>
-            <h1 className="animate-fade-up-delay max-w-xl text-4xl font-bold text-ink sm:text-5xl lg:text-[3.4rem]">
+            <p className="animate-fade-up mb-4 text-lg text-muted">
+              See what your operations are{' '}
+              <span className="font-semibold text-green">really</span> telling you.
+            </p>
+            <h1 className="animate-fade-up-delay max-w-xl text-4xl font-bold text-ink sm:text-5xl lg:text-[3.25rem]">
               One workspace for spend, subscriptions, AI usage, and automation health.
             </h1>
             <p className="animate-fade-up-delay-2 mt-5 max-w-lg text-lg text-muted">
@@ -51,13 +49,13 @@ export function HomePage() {
             <div className="animate-fade-up-delay-2 mt-8 flex flex-wrap gap-3">
               <Link
                 to="/app"
-                className="rounded-[10px] bg-teal px-5 py-3 text-sm font-semibold text-white shadow-[var(--shadow-soft)] transition hover:bg-[#0f766e]"
+                className="rounded-[10px] bg-blue px-5 py-3 text-sm font-semibold text-white shadow-[var(--shadow-soft)] transition hover:bg-blue-deep"
               >
                 Explore product demo
               </Link>
               <Link
                 to="/case-study/mirotech"
-                className="rounded-[10px] border border-fog bg-white/70 px-5 py-3 text-sm font-semibold text-ink transition hover:border-teal/40"
+                className="rounded-[10px] border border-fog bg-white/70 px-5 py-3 text-sm font-semibold text-ink transition hover:border-blue/40"
               >
                 Read the case study
               </Link>
@@ -67,7 +65,7 @@ export function HomePage() {
           <div className="animate-chart relative overflow-hidden rounded-[24px] border border-fog/80 bg-ink p-5 text-cloud shadow-[var(--shadow-lift)] sm:p-6">
             <div className="mb-4 flex items-start justify-between gap-3">
               <div>
-                <p className="text-xs uppercase tracking-[0.16em] text-signal">Executive view</p>
+                <p className="text-xs uppercase tracking-[0.16em] text-cyan">Executive view</p>
                 <p className="mt-1 font-[family-name:var(--font-display)] text-2xl font-bold text-white">
                   {currency(data.executive.monthlySpend)}
                   <span className="ml-2 text-sm font-normal text-fog">this month</span>
@@ -75,7 +73,7 @@ export function HomePage() {
               </div>
               <div className="rounded-[10px] bg-white/5 px-3 py-2 text-right">
                 <p className="text-[11px] text-fog">Projected savings</p>
-                <p className="tabular text-lg text-signal">{currency(data.executive.projectedSavings)}</p>
+                <p className="tabular text-lg text-green">{currency(data.executive.projectedSavings)}</p>
               </div>
             </div>
             <div className="h-52 w-full">
@@ -83,33 +81,33 @@ export function HomePage() {
                 <AreaChart data={data.spendTrend}>
                   <defs>
                     <linearGradient id="spendFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="#2DD4BF" stopOpacity={0.45} />
-                      <stop offset="100%" stopColor="#2DD4BF" stopOpacity={0} />
+                      <stop offset="0%" stopColor="#22D3EE" stopOpacity={0.45} />
+                      <stop offset="100%" stopColor="#22D3EE" stopOpacity={0} />
                     </linearGradient>
                   </defs>
                   <CartesianGrid stroke="rgba(197,212,222,0.12)" vertical={false} />
-                  <XAxis dataKey="month" stroke="#5c7383" tickLine={false} axisLine={false} />
+                  <XAxis dataKey="month" stroke="#64748b" tickLine={false} axisLine={false} />
                   <YAxis hide />
                   <Tooltip
                     contentStyle={{
-                      background: '#1a2d3a',
-                      border: '1px solid #2a3f4d',
+                      background: '#12233a',
+                      border: '1px solid #1e3348',
                       borderRadius: 10,
-                      color: '#e8eef2',
+                      color: '#e8eef5',
                     }}
                     formatter={(value: number) => currency(value)}
                   />
                   <Area
                     type="monotone"
                     dataKey="spend"
-                    stroke="#2DD4BF"
+                    stroke="#22D3EE"
                     fill="url(#spendFill)"
                     strokeWidth={2.5}
                   />
                   <Area
                     type="monotone"
                     dataKey="optimized"
-                    stroke="#F59E0B"
+                    stroke="#7DDC65"
                     fill="transparent"
                     strokeWidth={2}
                     strokeDasharray="4 4"
@@ -167,7 +165,7 @@ export function HomePage() {
           </div>
           <Link
             to="/product"
-            className="rounded-[10px] bg-ink px-5 py-3 text-sm font-semibold text-signal-soft transition hover:bg-ink-soft"
+            className="rounded-[10px] bg-ink px-5 py-3 text-sm font-semibold text-cyan transition hover:bg-ink-soft"
           >
             Product overview
           </Link>

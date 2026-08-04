@@ -34,7 +34,7 @@ const assets = [
 export function CollateralPage() {
   return (
     <main className="mx-auto max-w-6xl px-5 py-14">
-      <p className="text-xs uppercase tracking-[0.18em] text-teal">Marketing & sales</p>
+      <p className="text-xs uppercase tracking-[0.18em] text-blue">Marketing & sales</p>
       <h1 className="mt-3 text-4xl font-bold text-ink">Launch and sales enablement</h1>
       <p className="mt-4 max-w-2xl text-muted">
         Collateral designed as part of the MiroTech system. Full artboards live in Figma; on-page
@@ -68,7 +68,7 @@ export function CollateralPage() {
       </section>
 
       <div className="mt-12">
-        <Link to="/case-study/mirotech" className="text-sm font-semibold text-teal">
+        <Link to="/case-study/mirotech" className="text-sm font-semibold text-blue">
           ← Back to case study
         </Link>
       </div>
@@ -95,7 +95,7 @@ function OnePagerPreview() {
         </div>
         <div>
           <h4 className="font-bold text-ink">Sample outcome</h4>
-          <p className="mt-2 tabular text-3xl font-bold text-teal">$41.4k</p>
+          <p className="mt-2 tabular text-3xl font-bold text-blue">$41.4k</p>
           <p className="text-sm text-muted">projected monthly savings · 82% confidence · sample data</p>
         </div>
       </div>
@@ -154,8 +154,8 @@ function AdsPreview() {
       </div>
       <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
         {['See spend', 'Find waste', 'Approve fixes', 'Forecast savings'].map((step, i) => (
-          <div key={step} className="rounded-[12px] border border-teal/30 bg-signal-soft/40 p-4">
-            <p className="font-mono text-xs text-teal">{i + 1}/4</p>
+          <div key={step} className="rounded-[12px] border border-blue/30 bg-signal-soft/40 p-4">
+            <p className="font-mono text-xs text-blue">{i + 1}/4</p>
             <p className="mt-1 text-sm font-bold text-ink">{step}</p>
           </div>
         ))}
@@ -173,7 +173,7 @@ function EmailPreview() {
         Today we’re opening the Ops Intelligence demo — spend, subscriptions, AI usage, and
         automation health with recommendations you can approve.
       </p>
-      <div className="mt-5 inline-block rounded-[10px] bg-teal px-4 py-2 text-sm font-semibold text-white">
+      <div className="mt-5 inline-block rounded-[10px] bg-blue px-4 py-2 text-sm font-semibold text-white">
         Open the demo
       </div>
     </div>

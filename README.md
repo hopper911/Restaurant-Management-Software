@@ -55,3 +55,7 @@ npm run preview
 ## Positioning
 
 Growing companies use dozens of technology services but lack one clear view of cost, utilization, automation health, and optimization opportunities. MiroTech consolidates those signals into one understandable workspace with sourced recommendations and savings forecasts.
+
+**Tagline:** See what your operations are *really* telling you.
+
+**Brand:** Network-M logo · navy `#0A1628` · blue `#2563EB` · cyan `#22D3EE` · green `#7DDC65` · Manrope. SVG kit in `public/brand/`.

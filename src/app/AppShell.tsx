@@ -10,7 +10,7 @@ import {
   Sparkles,
   Wallet,
 } from 'lucide-react'
-import { BrandMark } from '../components/BrandMark'
+import { BrandMark, LogoLockup } from '../components/BrandMark'
 import data from '../data/sample-ops.json'
 
 const nav = [
@@ -30,14 +30,8 @@ export function AppShell() {
     <div className="min-h-screen bg-[#e9eef2] text-ink">
       <div className="mx-auto flex min-h-[calc(100vh-28px)] max-w-[1400px]">
         <aside className="hidden w-64 shrink-0 border-r border-fog bg-ink text-cloud md:flex md:flex-col">
-          <div className="flex items-center gap-3 border-b border-white/10 px-5 py-5">
-            <BrandMark light size={32} />
-            <div>
-              <p className="font-[family-name:var(--font-display)] text-sm font-bold text-white">
-                MiroTech
-              </p>
-              <p className="text-[10px] uppercase tracking-[0.14em] text-signal">Ops Intelligence</p>
-            </div>
+          <div className="border-b border-white/10 px-5 py-5">
+            <LogoLockup light size={32} />
           </div>
           <nav className="flex-1 space-y-1 p-3">
             {nav.map((item) => (
@@ -76,7 +70,7 @@ export function AppShell() {
             </div>
             <Link
               to={`/app/recommendations/${data.recommendations[0].id}`}
-              className="rounded-[10px] bg-teal px-3 py-2 text-xs font-semibold text-white"
+              className="rounded-[10px] bg-blue px-3 py-2 text-xs font-semibold text-white"
             >
               {data.executive.openRecommendations} recommendations
             </Link>

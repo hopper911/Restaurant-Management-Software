@@ -25,7 +25,7 @@ export function ExpensesPage() {
               <XAxis dataKey="name" tickLine={false} axisLine={false} interval={0} angle={-20} textAnchor="end" height={60} />
               <YAxis tickFormatter={(v) => `$${Math.round(v / 1000)}k`} width={48} tickLine={false} axisLine={false} />
               <Tooltip formatter={(v: number) => currency(v)} />
-              <Bar dataKey="spend" fill="#0d9488" radius={[6, 6, 0, 0]} />
+              <Bar dataKey="spend" fill="#2563EB" radius={[6, 6, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>

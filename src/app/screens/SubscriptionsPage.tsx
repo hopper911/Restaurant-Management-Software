@@ -42,7 +42,7 @@ export function SubscriptionsPage() {
                       <div className="flex items-center gap-2">
                         <div className="h-2 w-24 overflow-hidden rounded-full bg-cloud">
                           <div
-                            className="h-full rounded-full bg-teal"
+                            className="h-full rounded-full bg-blue"
                             style={{ width: `${util}%` }}
                           />
                         </div>

@@ -24,7 +24,7 @@ export function OnboardingPage() {
         </ol>
         <button
           type="button"
-          className="mt-6 w-full rounded-[10px] bg-teal py-3 text-sm font-semibold text-white"
+          className="mt-6 w-full rounded-[10px] bg-blue py-3 text-sm font-semibold text-white"
         >
           Continue setup
         </button>
