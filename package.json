@@ -54,6 +54,9 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "dev:server": "npm --prefix server run dev",
+    "seed": "npm --prefix server run seed -- --reset",
+    "build:server": "npm --prefix server run build"
   }
 }

@@ -1,394 +1,841 @@
 {
   "staff": [
     {
-      "name": "Amanda Rossi",
-      "email": "amanda.rossi@example.com",
+      "id": "14e3351c-c682-59df-8857-3936c4129733",
+      "name": "Sarah Johnson",
+      "email": "sarah.j@restaurant.com",
+      "phone": "555-0101",
       "role": "manager",
-      "pin": "1001"
+      "hourlyRate": 25,
+      "isActive": true,
+      "hireDate": "2023-01-15",
+      "pin": "1234"
     },
     {
-      "name": "Jonathan Lee",
-      "email": "jonathan.lee@example.com",
-      "role": "manager",
-      "pin": "1002"
-    },
-    {
-      "name": "Priya Mehta",
-      "email": "priya.mehta@example.com",
-      "role": "manager",
-      "pin": "1003"
-    },
-    {
-      "name": "Victor Hernandez",
-      "email": "victor.hernandez@example.com",
+      "id": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "name": "Mike Chen",
+      "email": "mike.c@restaurant.com",
+      "phone": "555-0102",
       "role": "counter",
-      "pin": "1004"
+      "hourlyRate": 15,
+      "isActive": true,
+      "hireDate": "2023-06-10",
+      "pin": "2345"
     },
     {
-      "name": "Elena Petrova",
-      "email": "elena.petrova@example.com",
+      "id": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "name": "Emma Davis",
+      "email": "emma.d@restaurant.com",
+      "phone": "555-0103",
       "role": "counter",
-      "pin": "1005"
+      "hourlyRate": 15,
+      "isActive": true,
+      "hireDate": "2023-08-20",
+      "pin": "3456"
     },
     {
-      "name": "Tyler Nguyen",
-      "email": "tyler.nguyen@example.com",
-      "role": "counter",
-      "pin": "1006"
-    },
-    {
-      "name": "Maria Lopez",
-      "email": "maria.lopez@example.com",
-      "role": "counter",
-      "pin": "1007"
-    },
-    {
-      "name": "Chris O'Malley",
-      "email": "chris.o.malley@example.com",
-      "role": "counter",
-      "pin": "1008"
-    },
-    {
-      "name": "Dana Klein",
-      "email": "dana.klein@example.com",
-      "role": "counter",
-      "pin": "1009"
-    },
-    {
-      "name": "James Carter",
-      "email": "james.carter@example.com",
-      "role": "counter",
-      "pin": "1010"
-    },
-    {
-      "name": "Mia Alvarez",
-      "email": "mia.alvarez@example.com",
-      "role": "counter",
-      "pin": "1011"
-    },
-    {
-      "name": "Noah Kim",
-      "email": "noah.kim@example.com",
-      "role": "counter",
-      "pin": "1012"
-    },
-    {
-      "name": "Olivia Brooks",
-      "email": "olivia.brooks@example.com",
-      "role": "counter",
-      "pin": "1013"
-    },
-    {
-      "name": "Ethan Patel",
-      "email": "ethan.patel@example.com",
-      "role": "counter",
-      "pin": "1014"
-    },
-    {
-      "name": "Sophia Clark",
-      "email": "sophia.clark@example.com",
-      "role": "counter",
-      "pin": "1015"
-    },
-    {
-      "name": "Liam Johnson",
-      "email": "liam.johnson@example.com",
-      "role": "counter",
-      "pin": "1016"
-    },
-    {
-      "name": "Ava Richardson",
-      "email": "ava.richardson@example.com",
-      "role": "counter",
-      "pin": "1017"
-    },
-    {
-      "name": "Benjamin Torres",
-      "email": "benjamin.torres@example.com",
-      "role": "counter",
-      "pin": "1018"
-    },
-    {
-      "name": "Harper Lin",
-      "email": "harper.lin@example.com",
-      "role": "counter",
-      "pin": "1019"
-    },
-    {
-      "name": "Diego Morales",
-      "email": "diego.morales@example.com",
-      "role": "counter",
-      "pin": "1020"
-    },
-    {
-      "name": "Lily Park",
-      "email": "lily.park@example.com",
-      "role": "counter",
-      "pin": "1021"
-    },
-    {
-      "name": "Aiden Jones",
-      "email": "aiden.jones@example.com",
-      "role": "counter",
-      "pin": "1022"
-    },
-    {
-      "name": "Emma Sullivan",
-      "email": "emma.sullivan@example.com",
-      "role": "counter",
-      "pin": "1023"
-    },
-    {
-      "name": "Marco Silva",
-      "email": "marco.silva@example.com",
-      "role": "counter",
-      "pin": "1024"
-    },
-    {
-      "name": "Chloe Adams",
-      "email": "chloe.adams@example.com",
-      "role": "counter",
-      "pin": "1025"
-    },
-    {
-      "name": "Carter White",
-      "email": "carter.white@example.com",
-      "role": "counter",
-      "pin": "1026"
-    },
-    {
-      "name": "Natalie Rivera",
-      "email": "natalie.rivera@example.com",
-      "role": "counter",
-      "pin": "1027"
-    },
-    {
-      "name": "Gabriel Rossi",
-      "email": "gabriel.rossi@example.com",
-      "role": "counter",
-      "pin": "1028"
-    },
-    {
-      "name": "Zoe Martin",
-      "email": "zoe.martin@example.com",
-      "role": "counter",
-      "pin": "1029"
-    },
-    {
-      "name": "Lucas Brown",
-      "email": "lucas.brown@example.com",
-      "role": "counter",
-      "pin": "1030"
-    },
-    {
-      "name": "Isabella Chen",
-      "email": "isabella.chen@example.com",
-      "role": "counter",
-      "pin": "1031"
-    },
-    {
-      "name": "Dylan Scott",
-      "email": "dylan.scott@example.com",
-      "role": "counter",
-      "pin": "1032"
-    },
-    {
-      "name": "Grace Hill",
-      "email": "grace.hill@example.com",
-      "role": "counter",
-      "pin": "1033"
-    },
-    {
-      "name": "Elijah Cooper",
-      "email": "elijah.cooper@example.com",
-      "role": "counter",
-      "pin": "1034"
-    },
-    {
-      "name": "Aria Flores",
-      "email": "aria.flores@example.com",
-      "role": "counter",
-      "pin": "1035"
-    },
-    {
-      "name": "Jackson Reed",
-      "email": "jackson.reed@example.com",
-      "role": "counter",
-      "pin": "1036"
-    },
-    {
-      "name": "Layla Torres",
-      "email": "layla.torres@example.com",
-      "role": "counter",
-      "pin": "1037"
-    },
-    {
-      "name": "Logan Price",
-      "email": "logan.price@example.com",
-      "role": "counter",
-      "pin": "1038"
-    },
-    {
-      "name": "Stella Baker",
-      "email": "stella.baker@example.com",
-      "role": "counter",
-      "pin": "1039"
-    },
-    {
-      "name": "Emily Davis",
-      "email": "emily.davis@example.com",
-      "role": "counter",
-      "pin": "1040"
-    },
-    {
-      "name": "Ryan Stewart",
-      "email": "ryan.stewart@example.com",
-      "role": "counter",
-      "pin": "1041"
-    },
-    {
-      "name": "Natalie Cohen",
-      "email": "natalie.cohen@example.com",
-      "role": "counter",
-      "pin": "1042"
-    },
-    {
-      "name": "Jordan Miller",
-      "email": "jordan.miller@example.com",
-      "role": "counter",
-      "pin": "1043"
-    },
-    {
-      "name": "Hannah Torres",
-      "email": "hannah.torres@example.com",
-      "role": "counter",
-      "pin": "1044"
-    },
-    {
-      "name": "Leo Martinez",
-      "email": "leo.martinez@example.com",
-      "role": "counter",
-      "pin": "1045"
-    },
-    {
-      "name": "Antonio Rossi",
-      "email": "antonio.rossi@example.com",
+      "id": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "name": "Carlos Rodriguez",
+      "email": "carlos.r@restaurant.com",
+      "phone": "555-0104",
       "role": "kitchen",
-      "pin": "1046"
+      "hourlyRate": 18,
+      "isActive": true,
+      "hireDate": "2022-11-05",
+      "pin": "4567"
     },
     {
-      "name": "Clara Nguyen",
-      "email": "clara.nguyen@example.com",
+      "id": "20bd91e7-8112-5a52-a33b-78b090aa18d7",
+      "name": "Jessica Martinez",
+      "email": "jessica.m@restaurant.com",
+      "phone": "555-0105",
       "role": "kitchen",
-      "pin": "1047"
+      "hourlyRate": 18,
+      "isActive": true,
+      "hireDate": "2023-03-12",
+      "pin": "5678"
     },
     {
-      "name": "Victor Morales",
-      "email": "victor.morales@example.com",
-      "role": "kitchen",
-      "pin": "1048"
+      "id": "3730d26d-73b8-5a53-a636-39c4721d09c9",
+      "name": "Admin User",
+      "email": "admin@restaurant.com",
+      "phone": "555-0100",
+      "role": "admin",
+      "hourlyRate": 30,
+      "isActive": true,
+      "hireDate": "2022-01-01",
+      "pin": "0000"
+    }
+  ],
+  "inventoryItems": [
+    {
+      "id": "6e8bf5c3-94a0-5d80-be56-67aee4197d6c",
+      "name": "Salmon Fillets",
+      "category": "Seafood",
+      "currentStock": 18,
+      "unit": "portions",
+      "reorderLevel": 8,
+      "lastRestocked": "2026-08-01T20:00:00.000Z",
+      "supplier": "Ocean Fresh Supply",
+      "costPerUnit": 12.5
     },
     {
-      "name": "Sarah King",
-      "email": "sarah.king@example.com",
-      "role": "kitchen",
-      "pin": "1049"
+      "id": "14670f18-9972-5dfe-8375-d9ff155f43a7",
+      "name": "Ribeye Steaks",
+      "category": "Meat",
+      "currentStock": 12,
+      "unit": "portions",
+      "reorderLevel": 5,
+      "lastRestocked": "2026-08-02T20:00:00.000Z",
+      "supplier": "Premium Meats Co",
+      "costPerUnit": 16.2
     },
     {
-      "name": "Daniel Perez",
-      "email": "daniel.perez@example.com",
-      "role": "kitchen",
-      "pin": "1050"
+      "id": "cf844c52-3fcb-5579-b2ab-8c713a1c14cc",
+      "name": "Romaine Lettuce",
+      "category": "Produce",
+      "currentStock": 45,
+      "unit": "heads",
+      "reorderLevel": 15,
+      "lastRestocked": "2026-08-02T20:00:00.000Z",
+      "supplier": "Fresh Farms",
+      "costPerUnit": 1.5
     },
     {
-      "name": "Julia Roberts",
-      "email": "julia.roberts@example.com",
-      "role": "kitchen",
-      "pin": "1051"
+      "id": "70ae6855-a615-5c5e-bd9d-06915f86ca5b",
+      "name": "Calamari",
+      "category": "Seafood",
+      "currentStock": 8,
+      "unit": "lbs",
+      "reorderLevel": 10,
+      "lastRestocked": "2026-07-31T20:00:00.000Z",
+      "supplier": "Ocean Fresh Supply",
+      "costPerUnit": 8.5
     },
     {
-      "name": "Adam Brooks",
-      "email": "adam.brooks@example.com",
-      "role": "kitchen",
-      "pin": "1052"
+      "id": "e37c2d00-f1f1-5038-b2ce-d909c58e2276",
+      "name": "Mozzarella Cheese",
+      "category": "Dairy",
+      "currentStock": 6,
+      "unit": "lbs",
+      "reorderLevel": 5,
+      "lastRestocked": "2026-08-01T20:00:00.000Z",
+      "supplier": "Dairy Delights",
+      "costPerUnit": 5.8
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "b9059134-9be0-5e88-b76f-3325b6f303bf",
+      "name": "Caesar Salad",
+      "category": "appetizers",
+      "price": 12.99,
+      "description": "Crisp romaine, parmesan, croutons",
+      "available": true,
+      "prepTime": 10,
+      "cost": 4.5
     },
     {
-      "name": "Monica Silva",
-      "email": "monica.silva@example.com",
-      "role": "kitchen",
-      "pin": "1053"
+      "id": "02818d96-22a0-5612-ab42-a6344f683d93",
+      "name": "Bruschetta",
+      "category": "appetizers",
+      "price": 10.99,
+      "description": "Toasted bread with tomatoes and basil",
+      "available": true,
+      "prepTime": 8,
+      "cost": 3.2
     },
     {
-      "name": "Brandon Lee",
-      "email": "brandon.lee@example.com",
-      "role": "kitchen",
-      "pin": "1054"
+      "id": "b13ab66c-f5b2-556d-bfd8-c8d8f992c74c",
+      "name": "Calamari",
+      "category": "appetizers",
+      "price": 14.99,
+      "description": "Lightly fried squid with marinara",
+      "available": true,
+      "prepTime": 12,
+      "cost": 6.8
     },
     {
-      "name": "Ava Kim",
-      "email": "ava.kim@example.com",
-      "role": "kitchen",
-      "pin": "1055"
+      "id": "cb9b6dd3-b60b-5f65-82b3-0907870f89a6",
+      "name": "Grilled Salmon",
+      "category": "mains",
+      "price": 28.99,
+      "description": "Atlantic salmon with seasonal vegetables",
+      "available": true,
+      "prepTime": 20,
+      "cost": 12.5
     },
     {
-      "name": "Carlos Torres",
-      "email": "carlos.torres@example.com",
-      "role": "kitchen",
-      "pin": "1056"
+      "id": "ecfe0f2b-4e8b-5691-99e3-581bf95ab383",
+      "name": "Ribeye Steak",
+      "category": "mains",
+      "price": 36.99,
+      "description": "12oz ribeye with mashed potatoes",
+      "available": true,
+      "prepTime": 25,
+      "cost": 16.2
     },
     {
-      "name": "Iris Moore",
-      "email": "iris.moore@example.com",
-      "role": "kitchen",
-      "pin": "1057"
+      "id": "abc9e1ea-61b8-56c4-ace2-6315c25a3c26",
+      "name": "Pasta Carbonara",
+      "category": "mains",
+      "price": 22.99,
+      "description": "Creamy pasta with bacon and parmesan",
+      "available": true,
+      "prepTime": 15,
+      "cost": 7.8
     },
     {
-      "name": "Derek Hunt",
-      "email": "derek.hunt@example.com",
-      "role": "kitchen",
-      "pin": "1058"
+      "id": "1c1ba38a-9fae-5f33-bf90-ee6d1e50ec0f",
+      "name": "Chicken Parmesan",
+      "category": "mains",
+      "price": 24.99,
+      "description": "Breaded chicken with marinara and mozzarella",
+      "available": true,
+      "prepTime": 18,
+      "cost": 9.5
     },
     {
-      "name": "Faith Adams",
-      "email": "faith.adams@example.com",
-      "role": "kitchen",
-      "pin": "1059"
+      "id": "0a3f40f3-f96e-5e33-ba89-2aff4053cc4c",
+      "name": "Vegetarian Pizza",
+      "category": "mains",
+      "price": 18.99,
+      "description": "Wood-fired pizza with seasonal vegetables",
+      "available": false,
+      "prepTime": 15,
+      "cost": 6.3
     },
     {
-      "name": "Owen Bell",
-      "email": "owen.bell@example.com",
-      "role": "kitchen",
-      "pin": "1060"
+      "id": "0fa65a81-b46f-516b-b7b1-0d101df89dd8",
+      "name": "Garlic Bread",
+      "category": "sides",
+      "price": 6.99,
+      "description": "Toasted bread with garlic butter",
+      "available": true,
+      "prepTime": 5,
+      "cost": 2.1
     },
     {
-      "name": "Layla Foster",
-      "email": "layla.foster@example.com",
-      "role": "kitchen",
-      "pin": "1061"
+      "id": "90a15574-46bd-5a52-a479-91bf5344acfa",
+      "name": "French Fries",
+      "category": "sides",
+      "price": 5.99,
+      "description": "Crispy golden fries",
+      "available": true,
+      "prepTime": 8,
+      "cost": 1.8
     },
     {
-      "name": "Nico Garcia",
-      "email": "nico.garcia@example.com",
-      "role": "kitchen",
-      "pin": "1062"
+      "id": "67ca52f4-860a-58f7-b3a9-0324c0dbb198",
+      "name": "Tiramisu",
+      "category": "desserts",
+      "price": 9.99,
+      "description": "Classic Italian dessert",
+      "available": true,
+      "prepTime": 5,
+      "cost": 3.5
     },
     {
-      "name": "Hailey Reed",
-      "email": "hailey.reed@example.com",
-      "role": "kitchen",
-      "pin": "1063"
+      "id": "c379ac5f-5346-58ab-9ae0-e7633159152e",
+      "name": "Chocolate Lava Cake",
+      "category": "desserts",
+      "price": 10.99,
+      "description": "Warm chocolate cake with molten center",
+      "available": true,
+      "prepTime": 12,
+      "cost": 4.2
     },
     {
-      "name": "Evan Young",
-      "email": "evan.young@example.com",
-      "role": "kitchen",
-      "pin": "1064"
+      "id": "6aba0c54-a842-5069-94c1-b123e7254e26",
+      "name": "Coca Cola",
+      "category": "beverages",
+      "price": 3.99,
+      "description": "Classic soft drink",
+      "available": true,
+      "prepTime": 2,
+      "cost": 0.8
     },
     {
-      "name": "Maya Shah",
-      "email": "maya.shah@example.com",
-      "role": "kitchen",
-      "pin": "1065"
+      "id": "6eebe8c8-30c3-5c27-a704-d98c60a511f1",
+      "name": "Iced Tea",
+      "category": "beverages",
+      "price": 3.99,
+      "description": "Freshly brewed iced tea",
+      "available": true,
+      "prepTime": 2,
+      "cost": 0.6
+    },
+    {
+      "id": "4102f7dd-76ee-51e9-b1f2-1318813fbe2f",
+      "name": "Espresso",
+      "category": "beverages",
+      "price": 4.99,
+      "description": "Strong Italian coffee",
+      "available": true,
+      "prepTime": 3,
+      "cost": 1.2
+    }
+  ],
+  "orders": [
+    {
+      "id": "ab34172b-211f-52f2-8795-d13bd2b1d33a",
+      "orderNumber": 101,
+      "orderType": "pickup",
+      "customerName": "John Smith",
+      "customerPhone": "(555) 123-4567",
+      "status": "preparing",
+      "createdAt": "2026-08-03T19:45:00.000Z",
+      "updatedAt": "2026-08-03T19:50:00.000Z",
+      "estimatedReadyAt": "2026-08-03T20:10:00.000Z",
+      "subtotal": 45.97,
+      "tax": 3.68,
+      "total": 49.65,
+      "takenById": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "takenByName": "Mike Chen",
+      "isPaid": false,
+      "items": [
+        {
+          "menuItemId": "b9059134-9be0-5e88-b76f-3325b6f303bf",
+          "menuItemName": "Caesar Salad",
+          "quantity": 1,
+          "price": 12.99
+        },
+        {
+          "menuItemId": "cb9b6dd3-b60b-5f65-82b3-0907870f89a6",
+          "menuItemName": "Grilled Salmon",
+          "quantity": 1,
+          "price": 28.99
+        },
+        {
+          "menuItemId": "6aba0c54-a842-5069-94c1-b123e7254e26",
+          "menuItemName": "Coca Cola",
+          "quantity": 1,
+          "price": 3.99
+        }
+      ],
+      "payments": []
+    },
+    {
+      "id": "b0f0a972-ac78-555f-aed0-c21e195b9296",
+      "orderNumber": 102,
+      "orderType": "delivery",
+      "customerName": "Maria Garcia",
+      "customerPhone": "(555) 234-5678",
+      "status": "pending",
+      "createdAt": "2026-08-03T19:55:00.000Z",
+      "updatedAt": "2026-08-03T19:55:00.000Z",
+      "estimatedReadyAt": "2026-08-03T20:25:00.000Z",
+      "subtotal": 115.92,
+      "tax": 9.27,
+      "total": 125.19,
+      "takenById": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "takenByName": "Emma Davis",
+      "isPaid": false,
+      "deliveryAddress": "123 Main St, Apt 4B",
+      "items": [
+        {
+          "menuItemId": "02818d96-22a0-5612-ab42-a6344f683d93",
+          "menuItemName": "Bruschetta",
+          "quantity": 2,
+          "price": 10.99
+        },
+        {
+          "menuItemId": "ecfe0f2b-4e8b-5691-99e3-581bf95ab383",
+          "menuItemName": "Ribeye Steak",
+          "quantity": 2,
+          "price": 36.99
+        },
+        {
+          "menuItemId": "90a15574-46bd-5a52-a479-91bf5344acfa",
+          "menuItemName": "French Fries",
+          "quantity": 2,
+          "price": 5.99
+        },
+        {
+          "menuItemId": "6eebe8c8-30c3-5c27-a704-d98c60a511f1",
+          "menuItemName": "Iced Tea",
+          "quantity": 2,
+          "price": 3.99
+        }
+      ],
+      "payments": []
+    },
+    {
+      "id": "ee5b2deb-f97c-5565-a369-98fefc236a13",
+      "orderNumber": 103,
+      "orderType": "pickup",
+      "customerName": "David Lee",
+      "customerPhone": "(555) 345-6789",
+      "status": "ready",
+      "createdAt": "2026-08-03T19:35:00.000Z",
+      "updatedAt": "2026-08-03T19:58:00.000Z",
+      "estimatedReadyAt": "2026-08-03T19:58:00.000Z",
+      "subtotal": 34.97,
+      "tax": 2.8,
+      "total": 37.77,
+      "takenById": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "takenByName": "Mike Chen",
+      "isPaid": false,
+      "items": [
+        {
+          "menuItemId": "abc9e1ea-61b8-56c4-ace2-6315c25a3c26",
+          "menuItemName": "Pasta Carbonara",
+          "quantity": 1,
+          "price": 22.99
+        },
+        {
+          "menuItemId": "0fa65a81-b46f-516b-b7b1-0d101df89dd8",
+          "menuItemName": "Garlic Bread",
+          "quantity": 1,
+          "price": 6.99
+        },
+        {
+          "menuItemId": "4102f7dd-76ee-51e9-b1f2-1318813fbe2f",
+          "menuItemName": "Espresso",
+          "quantity": 1,
+          "price": 4.99
+        }
+      ],
+      "payments": []
+    },
+    {
+      "id": "bd00b01a-8829-5ce0-a60c-41785552cfe5",
+      "orderNumber": 104,
+      "orderType": "pickup",
+      "customerName": "Sarah Williams",
+      "customerPhone": "(555) 456-7890",
+      "status": "preparing",
+      "createdAt": "2026-08-03T19:40:00.000Z",
+      "updatedAt": "2026-08-03T19:52:00.000Z",
+      "estimatedReadyAt": "2026-08-03T20:05:00.000Z",
+      "subtotal": 92.92,
+      "tax": 7.43,
+      "total": 100.35,
+      "takenById": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "takenByName": "Emma Davis",
+      "isPaid": false,
+      "items": [
+        {
+          "menuItemId": "b13ab66c-f5b2-556d-bfd8-c8d8f992c74c",
+          "menuItemName": "Calamari",
+          "quantity": 1,
+          "price": 14.99
+        },
+        {
+          "menuItemId": "1c1ba38a-9fae-5f33-bf90-ee6d1e50ec0f",
+          "menuItemName": "Chicken Parmesan",
+          "quantity": 2,
+          "price": 24.99
+        },
+        {
+          "menuItemId": "67ca52f4-860a-58f7-b3a9-0324c0dbb198",
+          "menuItemName": "Tiramisu",
+          "quantity": 2,
+          "price": 9.99
+        },
+        {
+          "menuItemId": "6aba0c54-a842-5069-94c1-b123e7254e26",
+          "menuItemName": "Coca Cola",
+          "quantity": 2,
+          "price": 3.99
+        }
+      ],
+      "payments": []
+    },
+    {
+      "id": "c98966ee-93ab-5782-8505-4b52c6cd4594",
+      "orderNumber": 105,
+      "orderType": "pickup",
+      "customerName": "Michael Brown",
+      "customerPhone": "(555) 567-8901",
+      "status": "completed",
+      "createdAt": "2026-08-03T19:00:00.000Z",
+      "updatedAt": "2026-08-03T19:15:00.000Z",
+      "estimatedReadyAt": "2026-08-03T19:15:00.000Z",
+      "subtotal": 28.99,
+      "tax": 2.32,
+      "total": 31.31,
+      "takenById": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "takenByName": "Mike Chen",
+      "isPaid": true,
+      "items": [
+        {
+          "menuItemId": "cb9b6dd3-b60b-5f65-82b3-0907870f89a6",
+          "menuItemName": "Grilled Salmon",
+          "quantity": 1,
+          "price": 28.99
+        }
+      ],
+      "payments": [
+        {
+          "amount": 28.99,
+          "method": "credit",
+          "tip": 5,
+          "timestamp": "2026-08-03T19:15:00.000Z",
+          "processedByName": "Sarah Johnson",
+          "processedById": "14e3351c-c682-59df-8857-3936c4129733"
+        }
+      ],
+      "completedAt": "2026-08-03T19:15:00.000Z"
+    },
+    {
+      "id": "65c07c68-dda6-5a75-bd9c-a269e591beb1",
+      "orderNumber": 106,
+      "orderType": "delivery",
+      "customerName": "Jessica Martinez",
+      "customerPhone": "(555) 678-9012",
+      "status": "completed",
+      "createdAt": "2026-08-03T18:30:00.000Z",
+      "updatedAt": "2026-08-03T19:10:00.000Z",
+      "estimatedReadyAt": "2026-08-03T19:10:00.000Z",
+      "subtotal": 92.94,
+      "tax": 7.44,
+      "total": 100.38,
+      "takenById": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "takenByName": "Emma Davis",
+      "isPaid": true,
+      "deliveryAddress": "456 Oak Avenue",
+      "items": [
+        {
+          "menuItemId": "1c1ba38a-9fae-5f33-bf90-ee6d1e50ec0f",
+          "menuItemName": "Chicken Parmesan",
+          "quantity": 3,
+          "price": 24.99
+        },
+        {
+          "menuItemId": "90a15574-46bd-5a52-a479-91bf5344acfa",
+          "menuItemName": "French Fries",
+          "quantity": 3,
+          "price": 5.99
+        }
+      ],
+      "payments": [],
+      "completedAt": "2026-08-03T19:10:00.000Z"
+    }
+  ],
+  "scheduledShifts": [
+    {
+      "id": "9c7fc69b-ca21-5c93-9986-d06cf6edcb1a",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "date": "2026-08-03",
+      "shiftType": "morning",
+      "startTime": "08:00",
+      "endTime": "16:00"
+    },
+    {
+      "id": "13d85720-32b9-5ada-bd6b-357fb30f7e6b",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "date": "2026-08-03",
+      "shiftType": "evening",
+      "startTime": "16:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "6fabebf6-dd33-53fb-affe-3b1b278c30fd",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "date": "2026-08-03",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "9d432436-ef99-5b37-97df-8623d69c0c66",
+      "staffId": "20bd91e7-8112-5a52-a33b-78b090aa18d7",
+      "date": "2026-08-03",
+      "shiftType": "evening",
+      "startTime": "17:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "7c6f6a97-8e5d-54cf-86d2-8dd4e9fded89",
+      "staffId": "14e3351c-c682-59df-8857-3936c4129733",
+      "date": "2026-08-04",
+      "shiftType": "morning",
+      "startTime": "09:00",
+      "endTime": "17:00"
+    },
+    {
+      "id": "3f70d1e6-7101-54fc-8e20-9475de10e7e2",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "date": "2026-08-04",
+      "shiftType": "morning",
+      "startTime": "08:00",
+      "endTime": "16:00"
+    },
+    {
+      "id": "d0849093-4baf-5f5b-8dac-5f841faa7972",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "date": "2026-08-04",
+      "shiftType": "evening",
+      "startTime": "16:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "c3555594-27f8-5aa6-baea-22f203bf2e2f",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "date": "2026-08-04",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "c75e1575-8805-53ce-92fa-8c635160bc90",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "date": "2026-08-05",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "20:00"
+    },
+    {
+      "id": "a7e37765-e305-587f-b270-474e17ca733b",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "date": "2026-08-05",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "d0e378be-9cbb-533e-94d9-5f22ce79be13",
+      "staffId": "20bd91e7-8112-5a52-a33b-78b090aa18d7",
+      "date": "2026-08-05",
+      "shiftType": "evening",
+      "startTime": "16:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "a1b939f4-c386-5d7b-a745-39b70fc204b6",
+      "staffId": "14e3351c-c682-59df-8857-3936c4129733",
+      "date": "2026-08-06",
+      "shiftType": "full-day",
+      "startTime": "09:00",
+      "endTime": "18:00"
+    },
+    {
+      "id": "9fb75a24-f76c-5185-93b6-ad9ccb8ad053",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "date": "2026-08-06",
+      "shiftType": "morning",
+      "startTime": "08:00",
+      "endTime": "16:00"
+    },
+    {
+      "id": "dd1f0a19-dab2-5a58-996e-690d305152f1",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "date": "2026-08-06",
+      "shiftType": "evening",
+      "startTime": "16:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "ba5543bd-a4f1-516a-95aa-5528a1038ad5",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "date": "2026-08-06",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "f8c2f1a9-ec91-56bd-9c8f-7a0dbf0ff1e9",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "date": "2026-08-07",
+      "shiftType": "morning",
+      "startTime": "08:00",
+      "endTime": "16:00"
+    },
+    {
+      "id": "77e68488-6f59-530f-b482-9799740e7dfe",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "date": "2026-08-07",
+      "shiftType": "evening",
+      "startTime": "16:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "54e1017f-47a7-5ca3-bfea-e56a93a2b8b1",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "date": "2026-08-07",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "eace7fd2-4a43-5cc0-a166-6eefb8e1e35a",
+      "staffId": "20bd91e7-8112-5a52-a33b-78b090aa18d7",
+      "date": "2026-08-07",
+      "shiftType": "evening",
+      "startTime": "17:00",
+      "endTime": "22:00"
+    },
+    {
+      "id": "028bd20a-c2ee-5c5b-a6bb-ff12554bd8c7",
+      "staffId": "14e3351c-c682-59df-8857-3936c4129733",
+      "date": "2026-08-08",
+      "shiftType": "evening",
+      "startTime": "14:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "e9653fc8-f552-554b-a1d9-99f6328aae40",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "date": "2026-08-08",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "20:00"
+    },
+    {
+      "id": "844591ef-dd91-57ff-9d7f-35bcc2cc8f45",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "date": "2026-08-08",
+      "shiftType": "evening",
+      "startTime": "16:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "4749b87b-8daf-5c25-9824-d08d94353ae9",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "date": "2026-08-08",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "f816e644-b41f-51c9-b0c1-d823b92b948d",
+      "staffId": "20bd91e7-8112-5a52-a33b-78b090aa18d7",
+      "date": "2026-08-08",
+      "shiftType": "evening",
+      "startTime": "16:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "f64ed206-a441-56d6-b56f-265db46ddd1a",
+      "staffId": "14e3351c-c682-59df-8857-3936c4129733",
+      "date": "2026-08-09",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "20:00"
+    },
+    {
+      "id": "431fd323-0f0f-54e3-a276-087ef3e38733",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "date": "2026-08-09",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "0f4095c5-dc56-5519-b6f9-822f9f7a474c",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "date": "2026-08-09",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "65653211-c6cd-5bcb-b6cf-52938fc735bc",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "date": "2026-08-09",
+      "shiftType": "full-day",
+      "startTime": "10:00",
+      "endTime": "23:00"
+    },
+    {
+      "id": "c883e1da-cea5-555c-ac9a-6102452ef29e",
+      "staffId": "20bd91e7-8112-5a52-a33b-78b090aa18d7",
+      "date": "2026-08-09",
+      "shiftType": "full-day",
+      "startTime": "16:00",
+      "endTime": "23:00"
+    }
+  ],
+  "shiftLogs": [
+    {
+      "id": "f4f6622a-bfe6-54fd-b626-418bdd3de521",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71",
+      "clockIn": "2026-08-03T16:00:00.000Z",
+      "status": "clocked-in",
+      "ordersServed": 12,
+      "totalSales": 486.5
+    },
+    {
+      "id": "bc93fa39-726b-5e27-b411-34036b91caf4",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "clockIn": "2026-08-03T16:00:00.000Z",
+      "status": "clocked-in",
+      "ordersServed": 10,
+      "totalSales": 392.3
+    },
+    {
+      "id": "f651e999-167e-591d-8525-e6b25eb5ed6c",
+      "staffId": "878fa3de-ff2e-536b-b0f0-039224d7f19c",
+      "clockIn": "2026-08-03T15:00:00.000Z",
+      "status": "clocked-in"
+    }
+  ],
+  "timeOffRequests": [
+    {
+      "id": "6cd66875-1c0c-5f3f-93e2-bba1611b1044",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851",
+      "startDate": "2026-08-13",
+      "endDate": "2026-08-15",
+      "reason": "Family vacation",
+      "status": "pending",
+      "requestedAt": "2026-08-01T20:00:00.000Z"
+    },
+    {
+      "id": "0824db89-fad3-5d8c-b468-efa08feaa98d",
+      "staffId": "20bd91e7-8112-5a52-a33b-78b090aa18d7",
+      "startDate": "2026-08-08",
+      "endDate": "2026-08-08",
+      "reason": "Medical appointment",
+      "status": "approved",
+      "requestedAt": "2026-07-27T20:00:00.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "3d33c699-5bd0-5c06-bec5-bb7223c0f97c",
+      "timestamp": "2026-08-03T19:55:00.000Z",
+      "staffName": "Emma Davis",
+      "action": "Created Order",
+      "details": "Order #102 for Table 3",
+      "type": "order",
+      "staffId": "7a115310-a7e2-53a5-a460-58a8394c6851"
+    },
+    {
+      "id": "b66cca53-affb-5669-ac5f-ba3c89187f94",
+      "timestamp": "2026-08-03T19:50:00.000Z",
+      "staffName": "Mike Chen",
+      "action": "Updated Order Status",
+      "details": "Order #101 status changed to Preparing",
+      "type": "order",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71"
+    },
+    {
+      "id": "8cac1c87-7825-54b3-920d-09b86ed56a22",
+      "timestamp": "2026-08-03T19:45:00.000Z",
+      "staffName": "Mike Chen",
+      "action": "Created Order",
+      "details": "Order #101 for Table 1",
+      "type": "order",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71"
+    },
+    {
+      "id": "33beb2bf-f36b-587f-87c9-58025d69d93e",
+      "timestamp": "2026-08-03T19:15:00.000Z",
+      "staffName": "Sarah Johnson",
+      "action": "Processed Payment",
+      "details": "Payment of $33.99 for Order #105",
+      "type": "payment",
+      "staffId": "14e3351c-c682-59df-8857-3936c4129733"
+    },
+    {
+      "id": "4613f0bc-6eaf-544f-b6e5-d541736a5058",
+      "timestamp": "2026-08-03T16:00:00.000Z",
+      "staffName": "Mike Chen",
+      "action": "Clocked In",
+      "details": "Started shift",
+      "type": "staff",
+      "staffId": "2b1cc274-efa0-5f19-839a-ad2e8611cd71"
     }
   ]
 }
