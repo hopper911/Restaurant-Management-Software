@@ -1,0 +1,113 @@
+{
+  "disclaimer": "SAMPLE DATA — fictional company metrics for portfolio demonstration only.",
+  "company": "Helix Commerce (sample)",
+  "period": "July 2026",
+  "executive": {
+    "monthlySpend": 184320,
+    "optimizedSpend": 142890,
+    "projectedSavings": 41430,
+    "savingsConfidence": 0.82,
+    "riskScore": 28,
+    "opsHealth": 86,
+    "openRecommendations": 7,
+    "automationFailures": 3
+  },
+  "spendTrend": [
+    { "month": "Feb", "spend": 152400, "optimized": 148200 },
+    { "month": "Mar", "spend": 161200, "optimized": 151800 },
+    { "month": "Apr", "spend": 168900, "optimized": 149400 },
+    { "month": "May", "spend": 175600, "optimized": 146200 },
+    { "month": "Jun", "spend": 181100, "optimized": 144800 },
+    { "month": "Jul", "spend": 184320, "optimized": 142890 }
+  ],
+  "vendors": [
+    { "name": "AWS", "category": "Cloud", "spend": 62400, "trend": 8.2, "team": "Platform" },
+    { "name": "OpenAI", "category": "AI API", "spend": 28150, "trend": 22.4, "team": "Product" },
+    { "name": "Datadog", "category": "Observability", "spend": 12480, "trend": -3.1, "team": "SRE" },
+    { "name": "Slack", "category": "SaaS", "spend": 4860, "trend": 1.2, "team": "Company" },
+    { "name": "Notion", "category": "SaaS", "spend": 2140, "trend": 0, "team": "Ops" },
+    { "name": "Vercel", "category": "Cloud", "spend": 8920, "trend": 11.5, "team": "Frontend" },
+    { "name": "Anthropic", "category": "AI API", "spend": 16340, "trend": 18.7, "team": "Product" },
+    { "name": "GitHub", "category": "SaaS", "spend": 3180, "trend": 4.0, "team": "Engineering" }
+  ],
+  "aiUsage": [
+    { "model": "gpt-4.1", "tokens": 42.6, "cost": 18420, "team": "Support AI", "anomaly": false },
+    { "model": "claude-sonnet", "tokens": 31.2, "cost": 12110, "team": "Docs Agent", "anomaly": false },
+    { "model": "gpt-4.1-mini", "tokens": 88.4, "cost": 4120, "team": "Classification", "anomaly": false },
+    { "model": "embedding-3", "tokens": 210.0, "cost": 1890, "team": "Search", "anomaly": false },
+    { "model": "gpt-4.1", "tokens": 12.8, "cost": 6030, "team": "Experiment X", "anomaly": true }
+  ],
+  "subscriptions": [
+    { "name": "Figma Organization", "owner": "Design", "seats": 24, "used": 18, "renewal": "2026-09-12", "monthly": 1080, "status": "healthy" },
+    { "name": "Linear", "owner": "Engineering", "seats": 40, "used": 37, "renewal": "2026-08-20", "monthly": 320, "status": "healthy" },
+    { "name": "Adobe Creative Cloud", "owner": "Marketing", "seats": 12, "used": 4, "renewal": "2026-10-01", "monthly": 659, "status": "unused" },
+    { "name": "Zoom Pro", "owner": "People", "seats": 60, "used": 22, "renewal": "2026-08-08", "monthly": 480, "status": "underused" },
+    { "name": "HubSpot Marketing", "owner": "Growth", "seats": 8, "used": 8, "renewal": "2026-11-15", "monthly": 890, "status": "healthy" },
+    { "name": "Airtable", "owner": "Ops", "seats": 15, "used": 3, "renewal": "2026-09-30", "monthly": 270, "status": "unused" }
+  ],
+  "automations": [
+    { "name": "Invoice sync → NetSuite", "failures": 0, "runtimeMin": 4.2, "volume": 1280, "impact": "Finance close", "health": "ok" },
+    { "name": "Lead enrich → CRM", "failures": 2, "runtimeMin": 11.8, "volume": 4200, "impact": "Pipeline freshness", "health": "warn" },
+    { "name": "Nightly warehouse ETL", "failures": 1, "runtimeMin": 48.0, "volume": 30, "impact": "Reporting lag", "health": "warn" },
+    { "name": "Support ticket triage", "failures": 0, "runtimeMin": 1.1, "volume": 9600, "impact": "SLA", "health": "ok" },
+    { "name": "License reclaim bot", "failures": 0, "runtimeMin": 6.5, "volume": 14, "impact": "SaaS waste", "health": "ok" }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-01",
+      "title": "Reclaim unused Adobe + Airtable seats",
+      "issue": "16 paid seats unused across two subscriptions for 45+ days.",
+      "evidence": "Seat utilization export · last login telemetry · renewal calendar",
+      "savings": 7420,
+      "risk": "Low — owners notified; licenses can be re-added in 24h",
+      "status": "ready",
+      "owner": "Ops"
+    },
+    {
+      "id": "rec-02",
+      "title": "Cap Experiment X gpt-4.1 spend",
+      "issue": "Anomalous 3.2× week-over-week token growth with no traffic driver.",
+      "evidence": "API usage spike · no corresponding product metric · retry storm suspected",
+      "savings": 4800,
+      "risk": "Medium — may slow experiment velocity until retry logic fixed",
+      "status": "review",
+      "owner": "Technical Lead"
+    },
+    {
+      "id": "rec-03",
+      "title": "Rightsize AWS staging to spot",
+      "issue": "Staging cluster runs on-demand 24/7 with <12% average CPU.",
+      "evidence": "CloudWatch utilization · schedule gaps · team ownership map",
+      "savings": 11200,
+      "risk": "Medium — requires schedule windows for overnight jobs",
+      "status": "ready",
+      "owner": "Platform"
+    }
+  ],
+  "forecast": [
+    { "month": "Aug", "current": 188400, "optimized": 141200 },
+    { "month": "Sep", "current": 192100, "optimized": 139800 },
+    { "month": "Oct", "current": 196800, "optimized": 138400 },
+    { "month": "Nov", "current": 201200, "optimized": 137200 },
+    { "month": "Dec", "current": 205500, "optimized": 136000 }
+  ],
+  "assistantExamples": [
+    {
+      "q": "Where can we save the most this month without touching production?",
+      "a": "Three non-production levers total ~$23.4k/mo: unused Adobe/Airtable seats ($7.4k), AWS staging rightsizing ($11.2k), and capping Experiment X retries ($4.8k). Confidence 82% based on 45-day utilization windows.",
+      "sources": ["Subscription inventory", "AWS utilization", "AI API anomalies"]
+    },
+    {
+      "q": "Which automations are hurting the business right now?",
+      "a": "Lead enrich → CRM has 2 failures this week and 11.8m average runtime, delaying pipeline freshness for Growth. Nightly ETL failed once, pushing reporting by ~4 hours.",
+      "sources": ["Automation health", "Failure logs"]
+    }
+  ],
+  "onboarding": [
+    "Connect cloud billing (AWS / GCP / Azure read-only)",
+    "Import SaaS subscriptions via SSO or CSV",
+    "Map AI API keys and team owners",
+    "Connect automation platforms (n8n, Zapier, Make)",
+    "Invite CFO, Ops, and Technical Lead roles"
+  ]
+}

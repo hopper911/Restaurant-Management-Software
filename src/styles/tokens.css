@@ -1,0 +1,181 @@
+:root {
+  /* Brand — MiroTech Ops Intelligence */
+  --mt-ink: #0f1c24;
+  --mt-ink-soft: #1a2d3a;
+  --mt-slate: #2a3f4d;
+  --mt-muted: #5c7383;
+  --mt-fog: #c5d4de;
+  --mt-cloud: #e8eef2;
+  --mt-paper: #f4f7f9;
+  --mt-white: #ffffff;
+
+  --mt-teal: #0d9488;
+  --mt-signal: #2dd4bf;
+  --mt-signal-soft: #99f6e4;
+  --mt-amber: #f59e0b;
+  --mt-amber-soft: #fde68a;
+  --mt-risk: #e11d48;
+  --mt-ok: #10b981;
+
+  /* Data viz palette */
+  --viz-1: #0d9488;
+  --viz-2: #2dd4bf;
+  --viz-3: #38bdf8;
+  --viz-4: #f59e0b;
+  --viz-5: #a78bfa;
+  --viz-6: #fb7185;
+
+  /* Typography */
+  --font-display: "Syne", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 40px rgba(15, 28, 36, 0.08);
+  --shadow-lift: 0 20px 50px rgba(15, 28, 36, 0.14);
+
+  color-scheme: light;
+  font-family: var(--font-body);
+  color: var(--mt-ink);
+  background: var(--mt-paper);
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(45, 212, 191, 0.18), transparent 55%),
+    radial-gradient(900px 500px at -5% 20%, rgba(56, 189, 248, 0.12), transparent 50%),
+    linear-gradient(180deg, #eef3f6 0%, var(--mt-paper) 40%, #edf2f5 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+}
+
+.sample-banner {
+  background: var(--mt-ink);
+  color: var(--mt-signal-soft);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 0.4rem 1rem;
+  font-family: var(--font-mono);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes chart-draw {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scaleY(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-fade-up-delay {
+  animation: fade-up 0.7s ease-out 0.15s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fade-up 0.7s ease-out 0.3s both;
+}
+
+.animate-chart {
+  animation: chart-draw 0.9s ease-out 0.25s both;
+  transform-origin: bottom;
+}
