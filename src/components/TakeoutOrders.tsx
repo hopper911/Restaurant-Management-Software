@@ -122,6 +122,9 @@ export function TakeoutOrders({
     if (!newOrder.customerName || !newOrder.customerPhone || newOrder.items.length === 0) {
       return;
     }
+    if (newOrder.orderType === 'delivery' && !newOrder.deliveryAddress.trim()) {
+      return;
+    }
 
     const subtotal = newOrder.items.reduce((sum, item) => sum + item.price * item.quantity, 0);
     const tax = subtotal * 0.08;
@@ -455,7 +458,12 @@ export function TakeoutOrders({
                 <Button 
                   className="w-full" 
                   onClick={handleSubmitOrder}
-                  disabled={!newOrder.customerName || !newOrder.customerPhone || newOrder.items.length === 0}
+                  disabled={
+                    !newOrder.customerName ||
+                    !newOrder.customerPhone ||
+                    newOrder.items.length === 0 ||
+                    (newOrder.orderType === 'delivery' && !newOrder.deliveryAddress.trim())
+                  }
                 >
                   Create Order
                 </Button>

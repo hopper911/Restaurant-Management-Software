@@ -59,9 +59,9 @@ export default defineConfig(({ mode }) => {
       outDir: 'build',
     },
     server: {
-      host: env.VITE_DEV_HOST ?? '127.0.0.1',
+      host: env.VITE_DEV_HOST ?? 'localhost',
       port,
-      open: env.VITE_DEV_OPEN ? env.VITE_DEV_OPEN === 'true' : true,
+      open: env.VITE_DEV_OPEN ? env.VITE_DEV_OPEN === 'true' : false,
     },
   };
 });

@@ -1,13 +1,12 @@
-
 # Restaurant Management Software
 
-This is a code bundle for Restaurant Management Software.
+Staff portal for takeout orders, menu, inventory, scheduling, and reports.
 
 - Figma Make: https://www.figma.com/make/e7OxRKLAyX8Z44PcnA1bvh/Restaurant-Management-Software
 - Published prototype: https://bliss-tuba-22915849.figma.site
 - Design file: https://www.figma.com/design/e7OxRKLAyX8Z44PcnA1bvh/Restaurant-Management-Software
 
-Seed data matches the Figma Make demo staff and sample orders:
+## Demo staff (after seeding)
 
 | Name | Role | PIN |
 |------|------|-----|
@@ -20,29 +19,66 @@ Seed data matches the Figma Make demo staff and sample orders:
 
 ## Prerequisites
 
-- Node.js 18 (recommended to manage via `nvm`; the repo ships with an `.nvmrc`)
-- npm 10+ (bundled with Node 18)
-- Docker (optional, but simplifies running the local Postgres instance defined in `docker-compose.yml`)
+- Node.js 18+ (`nvm use` with the shipped `.nvmrc`)
+- npm 10+
+- Postgres 16 (Docker via `docker-compose.yml`, or any local Postgres)
 
-## Frontend (Vite React app)
+## Quick start
 
-1. `nvm use` (or `nvm install` the first time) to ensure you are on Node 18.
-2. `npm install` in the project root.
-3. `npm run dev` to launch Vite on <http://localhost:5173>. Copy the root `.env.example` to `.env` only if you need to tweak the dev host/port.
+### 1. Database
 
-## API Server (Express + Postgres)
+**Option A — Docker (recommended):**
 
-1. Copy `server/.env.example` to `server/.env` and adjust values if your database differs from the defaults (`postgres://postgres:postgres@localhost:5432/restaurant`).
-2. From the repo root, run `docker compose up -d db` to bring up the Postgres container, or provide your own Postgres instance that matches the URL above.
-3. `cd server && npm install`.
-4. `npm run dev` inside `server/` to start the API (default port 4000). The server bootstraps the schema automatically the first time it connects.
+```bash
+docker compose up -d db
+```
 
-With both servers running, the React app will be available on Vite’s port and can query the API under `http://localhost:4000/api`.
+This exposes Postgres on host port **5433**.
 
-## Loading seed data
+**Option B — Local Postgres:** create a `restaurant` database, then in `server/.env` set:
 
-- Duplicate `server/seed-data.example.json` as `server/seed-data.json` (or point the seeding script at your own JSON file) and replace the example content with your real data. The top-level keys correspond to tables (`staff`, `inventoryItems`, `menuItems`, `orders`, etc.). `menuItems` can reference inventory by supplying either `inventoryItemIds` or `inventoryItemNames`.
-- From the `server/` directory run `npm run seed`. By default it looks for `server/seed-data.json`. Pass `--file path/to/file.json` to use a different file.
-- Add `--reset` if you want to wipe all existing records before inserting (the script truncates the tables in a single transaction).
-- The script validates the JSON structure with Zod, wraps inserts in a transaction, and reuses the same Postgres connection string that the API server uses. Make sure your database is reachable before running it.
-  
+```bash
+DATABASE_URL=postgres://postgres:postgres@localhost:5432/restaurant
+```
+
+### 2. API server
+
+```bash
+cp server/.env.example server/.env   # edit DATABASE_URL if needed
+cd server
+npm install
+npm run seed -- --reset              # loads Make demo data
+npm run dev                          # http://localhost:4000
+```
+
+Health check: `GET http://localhost:4000/health`
+
+### 3. Frontend
+
+```bash
+cp .env.example .env                 # optional
+npm install
+npm run dev                          # http://localhost:5173
+```
+
+Sign in with PIN `1234` (Sarah / manager) or use Quick Access on the login screen.
+
+## MVP features
+
+- Staff PIN login (role-gated tabs)
+- Dashboard KPIs + recent orders
+- Takeout order create / status / cancel
+- Menu CRUD + availability toggle
+- Inventory CRUD (managers)
+- Staff list + scheduling + time-off (managers)
+- Reports (managers)
+
+## Seed data
+
+`server/seed-data.json` matches the Figma Make demo. From `server/`:
+
+```bash
+npm run seed -- --reset
+```
+
+Use `--file path/to/file.json` for a custom dataset. Top-level keys: `staff`, `inventoryItems`, `menuItems`, `orders`, `scheduledShifts`, `shiftLogs`, `timeOffRequests`, `activityLogs`.

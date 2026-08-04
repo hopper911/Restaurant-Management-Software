@@ -124,7 +124,7 @@ export default function App() {
         setScheduledShifts(scheduledResponse);
         setTimeOffRequests(timeOffResponse);
         setActivityLogs(activityResponse);
-        setCurrentStaff((prev) => prev ?? staffResponse[0] ?? null);
+        // Keep the login screen — do not auto-select a staff member
       } catch (error) {
         if (!cancelled) {
           const message = error instanceof Error ? error.message : 'Failed to load data';
@@ -354,6 +354,80 @@ export default function App() {
       toast.success(`${updated.name} marked as ${updated.available ? 'available' : 'unavailable'}`);
     } catch (error) {
       const message = error instanceof Error ? error.message : 'Failed to update menu item availability';
+      toast.error(message);
+    }
+  };
+
+  const handleAddMenuItem = async (item: Parameters<typeof api.createMenuItem>[0]) => {
+    if (!currentStaff) return;
+
+    try {
+      const created = await api.createMenuItem(item);
+      setMenuItems((prev) => [created, ...prev]);
+
+      void addActivityLog(
+        currentStaff.id,
+        currentStaff.name,
+        'Added Menu Item',
+        `${created.name} added to the menu`,
+        'inventory'
+      );
+
+      toast.success(`${created.name} added to the menu`);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Failed to add menu item';
+      toast.error(message);
+      throw error;
+    }
+  };
+
+  const handleUpdateMenuItem = async (
+    itemId: string,
+    updates: Parameters<typeof api.updateMenuItem>[1]
+  ) => {
+    if (!currentStaff) return;
+
+    try {
+      const updated = await api.updateMenuItem(itemId, updates);
+      setMenuItems((prev) => prev.map((menuItem) => (menuItem.id === itemId ? updated : menuItem)));
+
+      void addActivityLog(
+        currentStaff.id,
+        currentStaff.name,
+        'Updated Menu Item',
+        `${updated.name} details updated`,
+        'inventory'
+      );
+
+      toast.success(`${updated.name} updated`);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Failed to update menu item';
+      toast.error(message);
+      throw error;
+    }
+  };
+
+  const handleDeleteMenuItem = async (itemId: string) => {
+    if (!currentStaff) return;
+
+    const item = menuItems.find((menuItem) => menuItem.id === itemId);
+    if (!item) return;
+
+    try {
+      await api.deleteMenuItem(itemId);
+      setMenuItems((prev) => prev.filter((menuItem) => menuItem.id !== itemId));
+
+      void addActivityLog(
+        currentStaff.id,
+        currentStaff.name,
+        'Removed Menu Item',
+        `${item.name} removed from the menu`,
+        'inventory'
+      );
+
+      toast.info(`${item.name} removed from the menu`);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Failed to delete menu item';
       toast.error(message);
     }
   };
@@ -725,9 +799,12 @@ export default function App() {
           </TabsContent>
 
           <TabsContent value="menu">
-            <MenuManagement 
-              menuItems={menuItems} 
-              onToggleAvailability={handleToggleMenuAvailability} 
+            <MenuManagement
+              menuItems={menuItems}
+              onToggleAvailability={handleToggleMenuAvailability}
+              onAddItem={handleAddMenuItem}
+              onUpdateItem={handleUpdateMenuItem}
+              onDeleteItem={handleDeleteMenuItem}
             />
           </TabsContent>
 
